@@ -1,7 +1,3 @@
-# Personality Quiz Starter Code
-
-This is a place for you to start building your personality quiz!
-
 ### Project Requirements
 Your project should:
 - Have at least three questions.
